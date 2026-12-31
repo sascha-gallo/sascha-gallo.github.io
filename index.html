@@ -1,390 +1,272 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Beruflicher Lebenslauf von Sascha Gallo, Microsoft 365 Spezialist mit Schwerpunkt auf Cloud, Security und Automatisierung.">
-  <title>Sascha Gallo | Lebenslauf</title>
-  <style>
-    :root {
-      --blue: #174ea6;
-      --dark: #172235;
-      --muted: #5d6878;
-      --line: #e4e9ef;
-      --background: #f5f7fa;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sascha Gallo – Microsoft 365 Specialist mit Schwerpunkt Cloud, Security und Automation.">
+<title>Sascha Gallo | Microsoft 365 Specialist</title>
 
-    * { box-sizing: border-box; }
+<style>
+:root {
+  --blue: #174ea6;
+  --dark: #172235;
+  --muted: #5d6878;
+  --line: #e4e9ef;
+  --background: #f5f7fa;
+}
 
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--dark);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-    }
+* { box-sizing: border-box; }
 
-    .container {
-      max-width: 920px;
-      margin: 48px auto;
-      background: white;
-      padding: 56px;
-      border-radius: 12px;
-      box-shadow: 0 8px 30px rgba(0,0,0,.06);
-    }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
 
-    header {
-      padding-bottom: 32px;
-      border-bottom: 2px solid var(--blue);
-    }
+.container {
+  max-width: 920px;
+  margin: 48px auto;
+  background: white;
+  padding: 56px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
 
-    h1 {
-      font-size: 42px;
-      line-height: 1.2;
-      margin: 0;
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-bottom: 28px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
 
-    .subtitle {
-      color: var(--blue);
-      font-size: 20px;
-      font-weight: bold;
-      margin-top: 10px;
-    }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: bold;
+}
 
-    .location {
-      color: var(--muted);
-      margin-top: 8px;
-    }
+nav a:hover, nav a.active {
+  color: var(--blue);
+}
 
-    h2 {
-      margin-top: 42px;
-      font-size: 23px;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 10px;
-    }
+header {
+  padding-bottom: 32px;
+  border-bottom: 2px solid var(--blue);
+}
 
-    h3 { margin-bottom: 4px; }
+h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin: 0;
+}
 
-    p { margin-top: 8px; }
+.subtitle {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
 
-    .entry {
-      border-left: 3px solid var(--blue);
-      padding-left: 20px;
-      margin: 24px 0;
-    }
+.location {
+  color: var(--muted);
+  margin-top: 8px;
+}
 
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
+h2 {
+  margin-top: 42px;
+  font-size: 23px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
 
-    .skill {
-      background: #edf3fc;
-      color: #174ea6;
-      padding: 7px 14px;
-      border-radius: 6px;
-      font-size: 14px;
-    }
+h3 { margin-bottom: 4px; }
 
-    footer {
-      margin-top: 50px;
-      padding-top: 20px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 14px;
-    }
+p { margin-top: 8px; }
 
-    @media (max-width: 650px) {
-      .container {
-        margin: 0;
-        padding: 28px 22px;
-        border-radius: 0;
-      }
-      h1 { font-size: 34px; }
-    }
+.entry {
+  border-left: 3px solid var(--blue);
+  padding-left: 20px;
+  margin: 24px 0;
+}
 
-    @media print {
-      body { background: white; }
-      .container {
-        margin: 0;
-        padding: 0;
-        box-shadow: none;
-      }
-    }
-  </style>
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.skill {
+  background: #edf3fc;
+  color: #174ea6;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.button.secondary {
+  background: #edf3fc;
+  color: var(--blue);
+}
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .container {
+    margin: 0;
+    padding: 28px 22px;
+    border-radius: 0;
+  }
+  h1 { font-size: 34px; }
+  nav { gap: 14px; }
+}
+</style>
 </head>
+
 <body>
-  <main class="container">
+<main class="container">
 
-    <header>
-      <h1>Sascha Gallo</h1>
-      <div class="subtitle">Microsoft 365 Spezialist</div>
-      <div class="location">Grünberg, Hessen · Deutschland</div>
-    </header>
+<nav aria-label="Hauptnavigation">
+  <a class="active" aria-current="page" href="index.html">Startseite</a>
+  <a href="lebenslauf.html">Lebenslauf</a>
+  <a href="projekte.html">Projekte</a>
+  <a href="kontakt.html">Über mich & Kontakt</a>
+</nav>
 
-    <section>
-      <h2>Berufliches Profil</h2>
-      <p>
-        IT-Spezialist mit über 20 Jahren Berufserfahrung und
-        Schwerpunkt auf Microsoft 365, Cloud-Technologien,
-        Identity & Access Management sowie Automatisierung.
-      </p>
-      <p>
-        Meine berufliche Entwicklung reicht vom technischen
-        Anwendersupport über IT Operations bis zur Administration
-        und Weiterentwicklung moderner Microsoft-Cloud-Umgebungen.
-        Neben dem operativen IT-Betrieb bringe ich Erfahrung
-        in der Konzeption und Umsetzung technischer Lösungen
-        sowie in der Koordination unternehmensweiter IT-Projekte mit.
-      </p>
-      <p>
-        Meine aktuellen Schwerpunkte liegen auf Microsoft Entra ID,
-        Microsoft Intune, Microsoft Graph, PowerShell,
-        Power Automate und Microsoft Copilot.
-      </p>
-    </section>
+<header>
+  <h1>Sascha Gallo</h1>
+  <div class="subtitle">
+    Microsoft 365 Specialist | Cloud | Security | Automation
+  </div>
+  <div class="location">
+    Grünberg, Hessen · Deutschland
+  </div>
+</header>
 
-    <section>
-      <h2>Berufserfahrung</h2>
+<section>
+  <h2>Willkommen</h2>
 
-      <div class="entry">
-        <h3>Microsoft 365 Specialist</h3>
-        <strong>Bender GmbH & Co. KG</strong>
-        <p>September 2023 – heute</p>
+  <p>
+    Ich bin Microsoft 365 Spezialist mit über 20 Jahren
+    Berufserfahrung im IT-Umfeld.
+  </p>
 
-        <p>
-          Administration, Weiterentwicklung und Modernisierung
-          der Microsoft-365-Umgebung mit Schwerpunkt auf
-          Cloud-Technologien, IT-Sicherheit und Automatisierung.
-        </p>
+  <p>
+    Meine Schwerpunkte liegen in der Administration,
+    Weiterentwicklung und Automatisierung moderner
+    Microsoft-Cloud-Umgebungen.
+  </p>
 
-        <p><strong>Ausgewählte Projekte und Verantwortungsbereiche:</strong></p>
+  <p>
+    Neben dem operativen IT-Betrieb beschäftige ich mich
+    intensiv mit Cloud Security, Identity & Access Management,
+    Microsoft Copilot und der Entwicklung automatisierter
+    IT-Prozesse.
+  </p>
 
-        <ul>
-          <li>
-            <strong>Microsoft Entra ID & Conditional Access:</strong>
-            Vollständige Neukonzeption und Implementierung
-            einer personabasierten Conditional-Access-Architektur.
-            Gemeinsame Entwicklung der Persona-Gruppen mit
-            einem Kollegen sowie eigenständiger Neuaufbau
-            differenzierter Zugriffs- und Sicherheitsrichtlinien
-            für die jeweiligen Benutzergruppen.
-          </li>
+  <p>
+    Dabei verbinde ich technische Expertise mit praktischer
+    Projekterfahrung – von unternehmensweiten Migrationen
+    bis zur Konzeption und Umsetzung moderner
+    Sicherheitsarchitekturen.
+  </p>
 
-          <li>
-            <strong>SharePoint-Modernisierung:</strong>
-            Aktive Mitgestaltung und Neustrukturierung
-            des unternehmensinternen SharePoint-Auftritts.
-          </li>
+  <div class="buttons">
+    <a class="button" href="lebenslauf.html">
+      Lebenslauf ansehen
+    </a>
 
-          <li>
-            <strong>Microsoft 365 Automatisierung:</strong>
-            Entwicklung und Umsetzung automatisierter
-            IT-Prozesse mit Power Automate,
-            Microsoft Graph und PowerShell.
-          </li>
+    <a class="button secondary" href="projekte.html">
+      Projekte entdecken
+    </a>
+  </div>
+</section>
 
-          <li>
-            <strong>Microsoft Copilot:</strong>
-            Entwicklung und Integration KI-gestützter
-            Lösungen zur Unterstützung und Automatisierung
-            interner IT-Prozesse.
-          </li>
+<section>
+  <h2>Meine Schwerpunkte</h2>
 
-          <li>
-            <strong>Endpoint Management:</strong>
-            Administration und Weiterentwicklung
-            der Geräteverwaltung mit Microsoft Intune.
-          </li>
+  <div class="entry">
+    <h3>Microsoft 365 & Cloud Administration</h3>
+    <p>
+      Administration und Weiterentwicklung von
+      Microsoft-365-Diensten und Cloud-Umgebungen.
+    </p>
+  </div>
 
-          <li>
-            <strong>Microsoft 365 Administration:</strong>
-            Betreuung und Weiterentwicklung von
-            Microsoft Teams, SharePoint Online
-            und weiteren Microsoft-365-Diensten.
-          </li>
+  <div class="entry">
+    <h3>Identity & Access Security</h3>
+    <p>
+      Konzeption und Implementierung von
+      Conditional-Access-Architekturen und
+      differenzierten Zugriffsrichtlinien.
+    </p>
+  </div>
 
-          <li>
-            <strong>Informationsschutz:</strong>
-            Beschäftigung mit Microsoft Purview,
-            Informationsklassifizierung und
-            Microsoft-365-Sicherheitsfunktionen.
-          </li>
-        </ul>
-      </div>
+  <div class="entry">
+    <h3>Automation & Microsoft Graph</h3>
+    <p>
+      Automatisierung von IT-Prozessen mit
+      Power Automate, Microsoft Graph und PowerShell.
+    </p>
+  </div>
 
-      <div class="entry">
-        <h3>IT Operations Specialist</h3>
-        <strong>Kulzer GmbH</strong>
-        <p>März 2017 – August 2023</p>
+  <div class="entry">
+    <h3>Microsoft Copilot & KI</h3>
+    <p>
+      Entwicklung und Integration KI-gestützter
+      Lösungen zur Unterstützung interner IT-Prozesse.
+    </p>
+  </div>
+</section>
 
-        <p>
-          Betreuung und Weiterentwicklung von IT-Services
-          sowie Umsetzung und Koordination
-          unternehmensweiter IT-Projekte.
-        </p>
+<section>
+  <h2>Technologien</h2>
 
-        <p><strong>Ausgewählte Projekte:</strong></p>
+  <div class="skills">
+    <span class="skill">Microsoft 365</span>
+    <span class="skill">Microsoft Entra ID</span>
+    <span class="skill">Conditional Access</span>
+    <span class="skill">Microsoft Intune</span>
+    <span class="skill">Microsoft Graph</span>
+    <span class="skill">PowerShell</span>
+    <span class="skill">Power Automate</span>
+    <span class="skill">Microsoft Copilot</span>
+    <span class="skill">SharePoint Online</span>
+    <span class="skill">Microsoft Purview</span>
+  </div>
+</section>
 
-        <ul>
-          <li>
-            <strong>Unternehmensweite Mobilfunkmigration:</strong>
-            Management und Koordination eines
-            Mobilfunkanbieterwechsels für rund
-            700 Mitarbeitende.
-          </li>
+<footer>
+  © Sascha Gallo · Microsoft 365 Specialist
+</footer>
 
-          <li>
-            <strong>Einführung von DocuSign:</strong>
-            Mitwirkung bei der Einführung einer
-            elektronischen Signaturlösung zur
-            Digitalisierung von Geschäftsprozessen.
-          </li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <h3>OnSite Support Techniker</h3>
-        <strong>ICT Solutions & Services GmbH</strong>
-        <p>Februar 2011 – Februar 2017</p>
-        <p><em>Einsatz bei Honeywell GmbH</em></p>
-
-        <ul>
-          <li>Fehleranalyse und Störungsbehebung in Windows-Client-Umgebungen</li>
-          <li>Mitarbeit am Windows-7-Rollout</li>
-          <li>Unterstützung bei unternehmensspezifischer Software</li>
-          <li>Unterstützung der lokalen IT bei Netzwerk- und Administrationsaufgaben</li>
-          <li>Installation und Austausch von Arbeitsplatzhardware</li>
-          <li>Technische Dokumentation</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <h3>OnSite Support Techniker</h3>
-        <strong>Perfect Staff GmbH</strong>
-        <p>August 2010 – Januar 2011</p>
-        <p><em>Einsatz bei Honeywell GmbH</em></p>
-      </div>
-
-      <div class="entry">
-        <h3>IT-Servicetechniker</h3>
-        <strong>VisuKom Telekommunikation</strong>
-        <p>April 2007 – Oktober 2007</p>
-
-        <ul>
-          <li>Einrichtung von Telefonanlagen und Computern</li>
-          <li>Installation von Telefonanschlüssen</li>
-          <li>Durchführung technischer Installationen beim Kunden</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <h3>HelpDesk-Mitarbeiter</h3>
-        <strong>Industriepark Wolfgang GmbH</strong>
-        <p>Februar 2005 – Februar 2007</p>
-
-        <ul>
-          <li>Technischer Anwendersupport</li>
-          <li>Telefonische und persönliche Kundenbetreuung</li>
-          <li>Installation und Konfiguration von Endgeräten</li>
-          <li>Einrichtung und Verwaltung von Benutzerprofilen</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Fachliche Kompetenzen</h2>
-
-      <div class="skills">
-        <span class="skill">Microsoft 365</span>
-        <span class="skill">Microsoft Entra ID</span>
-        <span class="skill">Conditional Access</span>
-        <span class="skill">Identity & Access Management</span>
-        <span class="skill">Microsoft Intune</span>
-        <span class="skill">Microsoft Teams</span>
-        <span class="skill">SharePoint Online</span>
-        <span class="skill">Microsoft Graph</span>
-        <span class="skill">PowerShell</span>
-        <span class="skill">Power Automate</span>
-        <span class="skill">Microsoft Copilot</span>
-        <span class="skill">Microsoft Purview</span>
-        <span class="skill">IT-Projektkoordination</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>Technische Schwerpunkte</h2>
-
-      <div class="entry">
-        <h3>Cloud Administration & Identity Security</h3>
-        <p>
-          Administration von Microsoft-365- und
-          Entra-ID-Umgebungen sowie Konzeption
-          und Implementierung differenzierter
-          Zugriffs- und Sicherheitsrichtlinien.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3>Automatisierung</h3>
-        <p>
-          Entwicklung und Umsetzung automatisierter
-          IT-Prozesse mit Power Automate,
-          Microsoft Graph und PowerShell.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3>Modern Workplace</h3>
-        <p>
-          Geräteverwaltung, Identitätsmanagement,
-          Zusammenarbeit und Weiterentwicklung
-          moderner Microsoft-365-Arbeitsumgebungen.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3>Künstliche Intelligenz</h3>
-        <p>
-          Einsatz von Microsoft Copilot und
-          KI-gestützten Automatisierungslösungen
-          zur Unterstützung interner IT-Prozesse.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3>IT-Projektmanagement</h3>
-        <p>
-          Erfahrung in der Planung, Koordination
-          und Umsetzung unternehmensweiter
-          IT-Projekte und Technologieeinführungen.
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Ausbildung</h2>
-
-      <div class="entry">
-        <h3>Ausbildung zum Prozessleitelektroniker</h3>
-        <strong>Industriepark Wolfgang GmbH</strong>
-        <p>August 2001 – Februar 2005</p>
-        <p>Erfolgreich abgeschlossene Berufsausbildung.</p>
-      </div>
-
-      <div class="entry">
-        <h3>Mittlere Reife</h3>
-        <strong>Eberhardschule Hanau</strong>
-        <p>Abschluss 2001</p>
-      </div>
-    </section>
-
-    <footer>
-      © Sascha Gallo · Beruflicher Lebenslauf
-    </footer>
-
-  </main>
+</main>
 </body>
 </html>

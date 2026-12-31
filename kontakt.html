@@ -1,1 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Über Sascha Gallo – Microsoft 365 Spezialist. Kontakt und berufliches Profil.">
+<title>Über mich & Kontakt | Sascha Gallo</title>
 
+<style>
+:root {
+  --blue: #174ea6;
+  --dark: #172235;
+  --muted: #5d6878;
+  --line: #e4e9ef;
+  --background: #f5f7fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 920px;
+  margin: 48px auto;
+  background: white;
+  padding: 56px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-bottom: 28px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: var(--blue);
+}
+
+header {
+  padding-bottom: 32px;
+  border-bottom: 2px solid var(--blue);
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+h2 {
+  margin-top: 42px;
+  font-size: 23px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+
+h3 { margin-bottom: 4px; }
+
+p { margin-top: 8px; }
+
+.entry {
+  border-left: 3px solid var(--blue);
+  padding-left: 20px;
+  margin: 24px 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .container {
+    margin: 0;
+    padding: 28px 22px;
+    border-radius: 0;
+  }
+  h1 { font-size: 34px; }
+  nav { gap: 14px; }
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<nav aria-label="Hauptnavigation">
+  <a href="index.html">Startseite</a>
+  <a href="lebenslauf.html">Lebenslauf</a>
+  <a href="projekte.html">Projekte</a>
+  <a class="active" aria-current="page" href="kontakt.html">Über mich & Kontakt</a>
+</nav>
+
+<header>
+  <h1>Über mich & Kontakt</h1>
+  <div class="subtitle">Sascha Gallo</div>
+</header>
+
+<section>
+  <h2>Über mich</h2>
+
+  <p>
+    Ich bin Sascha Gallo und arbeite als
+    Microsoft 365 Spezialist.
+  </p>
+
+  <p>
+    Seit über 20 Jahren bin ich im IT-Umfeld tätig.
+    Meine berufliche Laufbahn begann im technischen
+    Anwendersupport und entwickelte sich über
+    IT Operations hin zur Administration
+    und Weiterentwicklung von Microsoft-Cloud-Umgebungen.
+  </p>
+
+  <p>
+    Besonders interessieren mich moderne
+    Cloud-Technologien, IT-Sicherheit,
+    Automatisierung und der sinnvolle Einsatz
+    künstlicher Intelligenz.
+  </p>
+
+  <p>
+    Mein fachlicher Fokus liegt darauf,
+    technische Anforderungen zu verstehen,
+    praktikable Lösungen zu entwickeln
+    und diese nachhaltig in bestehende
+    IT-Umgebungen zu integrieren.
+  </p>
+</section>
+
+<section>
+  <h2>Meine Arbeitsbereiche</h2>
+
+  <div class="entry">
+    <h3>Microsoft 365</h3>
+    <p>
+      Administration, Weiterentwicklung
+      und Modernisierung von Cloud-Diensten.
+    </p>
+  </div>
+
+  <div class="entry">
+    <h3>Cloud Security</h3>
+    <p>
+      Identity & Access Management,
+      Conditional Access und sichere Zugriffsmodelle.
+    </p>
+  </div>
+
+  <div class="entry">
+    <h3>Automatisierung</h3>
+    <p>
+      Entwicklung effizienter IT-Prozesse
+      mit Microsoft Graph, PowerShell
+      und Power Automate.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+
+  <p>
+    Du möchtest dich über Microsoft 365,
+    Cloud-Technologien oder eine mögliche
+    berufliche Zusammenarbeit austauschen?
+  </p>
+
+  <p>
+    Ich freue mich über eine Nachricht.
+  </p>
+
+  <a class="button" href="mailto:sascha@familie-gallo.de">
+    E-Mail schreiben
+  </a>
+</section>
+
+<footer>
+  © Sascha Gallo · Über mich & Kontakt
+</footer>
+
+</main>
+</body>
+</html>

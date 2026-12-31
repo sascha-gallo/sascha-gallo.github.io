@@ -1,1 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Beruflicher Werdegang von Sascha Gallo – Microsoft 365 Spezialist.">
+<title>Lebenslauf | Sascha Gallo</title>
 
+<style>
+:root {
+  --blue: #174ea6;
+  --dark: #172235;
+  --muted: #5d6878;
+  --line: #e4e9ef;
+  --background: #f5f7fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 920px;
+  margin: 48px auto;
+  background: white;
+  padding: 56px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-bottom: 28px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: var(--blue);
+}
+
+header {
+  padding-bottom: 32px;
+  border-bottom: 2px solid var(--blue);
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+h2 {
+  margin-top: 42px;
+  font-size: 23px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+
+h3 { margin-bottom: 4px; }
+
+p { margin-top: 8px; }
+
+.entry {
+  border-left: 3px solid var(--blue);
+  padding-left: 20px;
+  margin: 24px 0;
+}
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .container {
+    margin: 0;
+    padding: 28px 22px;
+    border-radius: 0;
+  }
+  h1 { font-size: 34px; }
+  nav { gap: 14px; }
+}
+
+@media print {
+  body { background: white; }
+  .container {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  nav { display: none; }
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<nav aria-label="Hauptnavigation">
+  <a href="index.html">Startseite</a>
+  <a class="active" aria-current="page" href="lebenslauf.html">Lebenslauf</a>
+  <a href="projekte.html">Projekte</a>
+  <a href="kontakt.html">Über mich & Kontakt</a>
+</nav>
+
+<header>
+  <h1>Beruflicher Werdegang</h1>
+  <div class="subtitle">Sascha Gallo</div>
+</header>
+
+<section>
+  <h2>Berufliches Profil</h2>
+  <p>
+    IT-Spezialist mit über 20 Jahren Berufserfahrung.
+    Meine berufliche Entwicklung reicht vom technischen
+    Anwendersupport über IT Operations bis zur
+    Administration und Weiterentwicklung moderner
+    Microsoft-365-Umgebungen.
+  </p>
+</section>
+
+<section>
+  <h2>Berufserfahrung</h2>
+
+  <div class="entry">
+    <h3>Microsoft 365 Specialist</h3>
+    <strong>Bender GmbH & Co. KG</strong>
+    <p>September 2023 – heute</p>
+
+    <p>
+      Administration, Weiterentwicklung und Modernisierung
+      der Microsoft-365-Umgebung mit Schwerpunkt auf
+      Cloud-Technologien, IT-Sicherheit und Automatisierung.
+    </p>
+
+    <ul>
+      <li>
+        Vollständiger Neuaufbau einer personabasierten
+        Conditional-Access-Architektur in Microsoft Entra ID.
+        Gemeinsame Erarbeitung der Persona-Gruppen mit einem
+        Kollegen und eigenständige Implementierung
+        differenzierter Sicherheitsrichtlinien.
+      </li>
+
+      <li>
+        Aktive Mitgestaltung und Neustrukturierung
+        des unternehmensinternen SharePoint-Auftritts.
+      </li>
+
+      <li>
+        Entwicklung automatisierter IT-Prozesse mit
+        Power Automate, Microsoft Graph und PowerShell.
+      </li>
+
+      <li>
+        Entwicklung und Integration von
+        Microsoft-Copilot-Lösungen.
+      </li>
+
+      <li>
+        Administration und Weiterentwicklung
+        der Geräteverwaltung mit Microsoft Intune.
+      </li>
+
+      <li>
+        Administration von Microsoft Teams,
+        SharePoint Online und weiteren
+        Microsoft-365-Diensten.
+      </li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>IT Operations Specialist</h3>
+    <strong>Kulzer GmbH</strong>
+    <p>März 2017 – August 2023</p>
+
+    <p>
+      Betreuung und Weiterentwicklung von IT-Services
+      sowie Umsetzung unternehmensweiter IT-Projekte.
+    </p>
+
+    <ul>
+      <li>
+        Management und Koordination eines
+        Mobilfunkanbieterwechsels für rund
+        700 Mitarbeitende.
+      </li>
+
+      <li>
+        Einführung der elektronischen
+        Signaturlösung DocuSign.
+      </li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>OnSite Support Techniker</h3>
+    <strong>ICT Solutions & Services GmbH</strong>
+    <p>Februar 2011 – Februar 2017</p>
+    <p><em>Einsatz bei Honeywell GmbH</em></p>
+
+    <ul>
+      <li>Fehleranalyse in Windows-Client-Umgebungen</li>
+      <li>Mitarbeit am Windows-7-Rollout</li>
+      <li>Unterstützung bei unternehmensspezifischer Software</li>
+      <li>Netzwerk- und Administrationsunterstützung</li>
+      <li>Installation und Austausch von Arbeitsplatzhardware</li>
+      <li>Technische Dokumentation</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>OnSite Support Techniker</h3>
+    <strong>Perfect Staff GmbH</strong>
+    <p>August 2010 – Januar 2011</p>
+    <p><em>Einsatz bei Honeywell GmbH</em></p>
+  </div>
+
+  <div class="entry">
+    <h3>IT-Servicetechniker</h3>
+    <strong>VisuKom Telekommunikation</strong>
+    <p>April 2007 – Oktober 2007</p>
+
+    <ul>
+      <li>Einrichtung von Telefonanlagen und Computern</li>
+      <li>Installation von Telefonanschlüssen</li>
+      <li>Technische Installationen beim Kunden</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>HelpDesk-Mitarbeiter</h3>
+    <strong>Industriepark Wolfgang GmbH</strong>
+    <p>Februar 2005 – Februar 2007</p>
+
+    <ul>
+      <li>Technischer Anwendersupport</li>
+      <li>Telefonische und persönliche Kundenbetreuung</li>
+      <li>Installation und Konfiguration von Endgeräten</li>
+      <li>Einrichtung von Benutzerprofilen</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Ausbildung</h2>
+
+  <div class="entry">
+    <h3>Ausbildung zum Prozessleitelektroniker</h3>
+    <strong>Industriepark Wolfgang GmbH</strong>
+    <p>August 2001 – Februar 2005</p>
+    <p>Erfolgreich abgeschlossene Berufsausbildung.</p>
+  </div>
+
+  <div class="entry">
+    <h3>Mittlere Reife</h3>
+    <strong>Eberhardschule Hanau</strong>
+    <p>Abschluss 2001</p>
+  </div>
+</section>
+
+<footer>
+  © Sascha Gallo · Beruflicher Lebenslauf
+</footer>
+
+</main>
+</body>
+</html>

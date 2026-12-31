@@ -1,1 +1,286 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ausgewählte IT-Projekte von Sascha Gallo in Microsoft 365, Security und Automatisierung.">
+<title>Projekte | Sascha Gallo</title>
 
+<style>
+:root {
+  --blue: #174ea6;
+  --dark: #172235;
+  --muted: #5d6878;
+  --line: #e4e9ef;
+  --background: #f5f7fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 920px;
+  margin: 48px auto;
+  background: white;
+  padding: 56px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-bottom: 28px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: var(--blue);
+}
+
+header {
+  padding-bottom: 32px;
+  border-bottom: 2px solid var(--blue);
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+h2 {
+  margin-top: 42px;
+  font-size: 23px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+
+h3 { margin-bottom: 4px; }
+
+p { margin-top: 8px; }
+
+.entry {
+  border-left: 3px solid var(--blue);
+  padding-left: 20px;
+  margin: 24px 0;
+}
+
+.project-meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.skill {
+  background: #edf3fc;
+  color: #174ea6;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .container {
+    margin: 0;
+    padding: 28px 22px;
+    border-radius: 0;
+  }
+  h1 { font-size: 34px; }
+  nav { gap: 14px; }
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<nav aria-label="Hauptnavigation">
+  <a href="index.html">Startseite</a>
+  <a href="lebenslauf.html">Lebenslauf</a>
+  <a class="active" aria-current="page" href="projekte.html">Projekte</a>
+  <a href="kontakt.html">Über mich & Kontakt</a>
+</nav>
+
+<header>
+  <h1>Projekte & Erfahrungen</h1>
+  <div class="subtitle">
+    Cloud · Security · Automation · Modern Workplace
+  </div>
+</header>
+
+<section>
+  <h2>Microsoft 365 & Cloud Security</h2>
+
+  <div class="entry">
+    <h3>Neukonzeption von Microsoft Entra Conditional Access</h3>
+    <div class="project-meta">Bender GmbH & Co. KG</div>
+
+    <p>
+      Vollständiger Neuaufbau der Conditional-Access-Architektur
+      auf Basis unterschiedlicher Benutzer-Personas.
+    </p>
+
+    <ul>
+      <li>
+        Gemeinsame Entwicklung der Persona-Gruppen
+        mit einem Kollegen
+      </li>
+      <li>
+        Eigenständige Neukonzeption und Implementierung
+        differenzierter Conditional-Access-Richtlinien
+      </li>
+      <li>
+        Berücksichtigung unterschiedlicher
+        Zugriffs- und Sicherheitsanforderungen
+      </li>
+    </ul>
+
+    <div class="skills">
+      <span class="skill">Microsoft Entra ID</span>
+      <span class="skill">Conditional Access</span>
+      <span class="skill">Identity Security</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <h3>Modernisierung des SharePoint-Auftritts</h3>
+    <div class="project-meta">Bender GmbH & Co. KG</div>
+
+    <p>
+      Aktive Mitgestaltung und Neustrukturierung
+      des unternehmensinternen SharePoint-Auftritts.
+    </p>
+
+    <div class="skills">
+      <span class="skill">SharePoint Online</span>
+      <span class="skill">Modern Workplace</span>
+      <span class="skill">Collaboration</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Automatisierung & Künstliche Intelligenz</h2>
+
+  <div class="entry">
+    <h3>Microsoft 365 Prozessautomatisierung</h3>
+    <div class="project-meta">Bender GmbH & Co. KG</div>
+
+    <p>
+      Entwicklung und Umsetzung automatisierter
+      IT-Prozesse innerhalb der Microsoft-365-Umgebung.
+    </p>
+
+    <p>
+      Nutzung von Power Automate, Microsoft Graph
+      und PowerShell zur Unterstützung
+      administrativer Abläufe.
+    </p>
+
+    <div class="skills">
+      <span class="skill">Power Automate</span>
+      <span class="skill">Microsoft Graph</span>
+      <span class="skill">PowerShell</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <h3>Microsoft Copilot & KI-gestützte Lösungen</h3>
+    <div class="project-meta">Bender GmbH & Co. KG</div>
+
+    <p>
+      Entwicklung und Integration von
+      Microsoft-Copilot-Lösungen zur Unterstützung
+      und Automatisierung interner IT-Prozesse.
+    </p>
+
+    <div class="skills">
+      <span class="skill">Microsoft Copilot</span>
+      <span class="skill">Power Platform</span>
+      <span class="skill">Automation</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>IT-Projektkoordination & Digitalisierung</h2>
+
+  <div class="entry">
+    <h3>Unternehmensweite Mobilfunkmigration</h3>
+    <div class="project-meta">Kulzer GmbH</div>
+
+    <p>
+      Management und Koordination eines
+      Mobilfunkanbieterwechsels für rund
+      700 Mitarbeitende.
+    </p>
+
+    <div class="skills">
+      <span class="skill">IT-Projektkoordination</span>
+      <span class="skill">Migration</span>
+      <span class="skill">Mobilfunkmanagement</span>
+    </div>
+  </div>
+
+  <div class="entry">
+    <h3>Einführung von DocuSign</h3>
+    <div class="project-meta">Kulzer GmbH</div>
+
+    <p>
+      Einführung einer elektronischen Signaturlösung
+      zur Digitalisierung von Geschäftsprozessen.
+    </p>
+
+    <div class="skills">
+      <span class="skill">DocuSign</span>
+      <span class="skill">Digitalisierung</span>
+      <span class="skill">IT Operations</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © Sascha Gallo · Ausgewählte IT-Projekte
+</footer>
+
+</main>
+</body>
+</html>
